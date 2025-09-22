@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>هدية لأختي 🌸</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: linear-gradient(to bottom right, #ffe6f0, #e6ccff);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #5a2a5a;
+    }
+
+    header {
+      background-color: #a566ff;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      color: #fff;
+      text-shadow: 2px 2px #6a2c91;
+    }
+
+    nav {
+      margin: 15px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      color: #fff;
+      background: #6a2c91;
+      padding: 8px 18px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #fff;
+      color: #6a2c91;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    section h2 {
+      color: #6a2c91;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      padding: 25px;
+      margin: 25px auto;
+      max-width: 600px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #a566ff;
+      color: #fff;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      color: #ff6699;
+      font-size: 20px;
+      animation: floatUp 5s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {transform: translateY(0);}
+      100% {transform: translateY(-100vh);}
+    }
+
+    .quote {
+      font-style: italic;
+      background: #f9e6ff;
+      border-left: 5px solid #a566ff;
+      margin: 15px 0;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌸 لأجمل أخت 🌸</h1>
+    <nav>
+      <a href="#message">رسالتي</a>
+      <a href="#favorites">أشياء تحبينها</a>
+      <a href="#surprise">مفاجأة</a>
+    </nav>
+  </header>
+
+  <section id="message">
+    <div class="card">
+      <h2>إلى أختي الحبيبة 💖</h2>
+      <p>أردت أن أصنع لكِ مكاناً صغيراً على الإنترنت يكون عالمك الخاص، لأنكِ تستحقين كل ما هو جميل 🌸✨.</p>
+      <p class="quote">"أنتِ دائماً الأجمل بابتسامتك وروحك المرحة"</p>
+    </div>
+  </section>
+
+  <section id="favorites">
+    <div class="card">
+      <h2>أشياء أعرف أنكِ تحبينها 🌼</h2>
+      <ul style="list-style:none; padding:0;">
+        <li>🎨 الرسم وتلوين الشخصيات</li>
+        <li>📚 قراءة القصص والمانغا</li>
+        <li>🌸 الزهور والربيع</li>
+        <li>🎶 الموسيقى الهادئة</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="surprise">
+    <div class="card">
+      <h2>مفاجأة صغيرة 🎁</h2>
+      <p>اخترت لك موسيقى مبهجة تستمعين إليها في أي وقت تشعرين فيه بالملل:</p>
+      <audio controls>
+        <source src="https://www.bensound.com/bensound-music/bensound-sunny.mp3" type="audio/mpeg">
+        متصفحك لا يدعم تشغيل الصوت
+      </audio>
+    </div>
+  </section>
+
+  <footer>
+    <p>💖 من أخوك الذي يحبك كثيراً 🌸</p>
+  </footer>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 10 + "px";
+      heart.innerHTML = "💜";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+    setInterval(createHeart, 800);
+  </script>
+
+</body>
+</html>
